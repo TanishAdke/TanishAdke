@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-  <img alt="Tanish Adke — Windows Systems, Computer Vision, Full-Stack Web" src="./assets/banner-dark.svg" width="100%">
+  <img alt="Tanish Adke — Frontend Developer and AI Engineer" src="./assets/banner-dark.svg" width="100%">
 </picture>
 
 <br/>
@@ -19,26 +19,38 @@
 
 ### About
 
-Computer Science student building practical software across the stack — from low-level **Windows thermal tooling in Rust** and **computer-vision game controllers** to **TypeScript/Next.js web apps**.
+Computer Science student focused on **Frontend Engineering** and **AI Engineering** — crafting responsive, animated interfaces and wiring them to practical ML & agent-powered backends.
 
-- **Systems & Tooling:** Direct FFI (`ADLX`, `RyzenAdj`, `powrprof`), Windows automation, desktop apps
-- **CV / Audio / AI:** MediaPipe gesture tracking, FastAPI + `librosa` voice stress analysis, OpenEnv simulations
-- **Web:** Next.js, React 19, TypeScript, Tailwind CSS, Framer Motion
+- **Frontend Engineering:** React 19, Next.js, TypeScript, Tailwind CSS, Framer Motion, Vite
+- **AI Engineering:** Python, FastAPI, `scikit-learn`, `librosa`, OpenEnv agent evaluation, OpenAI & ML web integrations
+- **On the side:** Low-level Windows utilities & desktop tooling (Rust, C#, Python)
 
 ---
 
-### Selected Projects
+### Featured Projects
+
+| Project | Focus | Description | Stack |
+| :--- | :---: | :--- | :--- |
+| **[Yin-and-Yang](https://github.com/TanishAdke/Yin-and-Yang)** | Frontend | Competition-winning interactive portfolio built around the Yin & Yang philosophy ([live demo](https://zenith-ta.vercel.app/)) | `Next.js` `TypeScript` `Framer Motion` |
+| **[AI-Voice-Stress-Detection-System](https://github.com/TanishAdke/AI-Voice-Stress-Detection-System)** | AI · Full-Stack | Analyzes vocal frequency patterns to score conversational stress | `FastAPI` `librosa` `Next.js` |
+| **[Cloud-Simulation](https://github.com/TanishAdke/Cloud-Simulation)** | AI Agents | OpenEnv-compliant CloudOps simulation environment for evaluating AI agents on DevOps tasks | `Python` `Docker` `OpenEnv` |
+| **[Satyam-Advertising](https://github.com/TanishAdke/Satyam-Advertising)** | Frontend | Responsive business website for Satyam Advertising showcasing services & featured work | `Next.js` `TypeScript` `Tailwind CSS` |
+| **[b2b-client-portal](https://github.com/TanishAdke/b2b-client-portal)** | Frontend | Interactive B2B buyer portal frontend prototype | `React 19` `TypeScript` `Vite` |
+| **[Gesture-Combat-Controller](https://github.com/TanishAdke/Gesture-Combat-Controller)** | AI · Web | Browser-based real-time MediaPipe hand-gesture controller streamed via WebSockets | `JavaScript` `MediaPipe` `Python` |
+
+<details>
+<summary><b>More projects & side tooling</b></summary>
+
+<br/>
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| **[victus-thermal-rs](https://github.com/TanishAdke/victus-thermal-rs)** | Rust thermal controller for HP Victus (AMD SmartShift) laptops — direct ADLX/RyzenAdj FFI & native `powrprof` CPPC fallback | `Rust` `egui` `Win32` |
-| **[Gesture-Combat-Controller](https://github.com/TanishAdke/Gesture-Combat-Controller)** | Play Elden Ring and PC action games with real-time MediaPipe webcam hand gestures via WebSockets | `JavaScript` `Python` `MediaPipe` |
-| **[LUT-Generator](https://github.com/TanishAdke/LUT-Generator)** | Extracts cinematic color palettes from reference images and exports `.cube` LUTs for video editors | `Python` `OpenCV` `CustomTkinter` |
-| **[Yin-and-Yang](https://github.com/TanishAdke/Yin-and-Yang)** | Competition-winning interactive portfolio built around the Yin & Yang philosophy ([live demo](https://zenith-ta.vercel.app/)) | `Next.js` `TypeScript` `Framer Motion` |
-| **[AI-Voice-Stress-Detection-System](https://github.com/TanishAdke/AI-Voice-Stress-Detection-System)** | Full-stack app analyzing vocal frequency patterns to score conversational stress | `FastAPI` `librosa` `Next.js` |
-| **[WinStartup-Cleaner](https://github.com/TanishAdke/WinStartup-Cleaner)** | Lightweight Windows boot utility that clears volatile temp, browser, and game launcher caches | `Python` `Windows` |
-| **[ADLX-Thermal-control](https://github.com/TanishAdke/ADLX-Thermal-control)** | Original C#/WPF AMD Radeon RX 6500M thermal controller (predecessor to `victus-thermal-rs`) | `C#` `C++` `ADLX` |
-| **[Cloud-Simulation](https://github.com/TanishAdke/Cloud-Simulation)** | OpenEnv-compliant CloudOps simulation environment for evaluating AI agents on DevOps tasks | `Python` `Docker` |
+| **[LUT-Generator](https://github.com/TanishAdke/LUT-Generator)** | Extracts cinematic color palettes from reference images and exports `.cube` LUTs | `Python` `scikit-learn` `OpenCV` |
+| **[victus-thermal-rs](https://github.com/TanishAdke/victus-thermal-rs)** | Windows thermal controller for HP Victus (AMD SmartShift) laptops | `Rust` `egui` `Win32` |
+| **[WinStartup-Cleaner](https://github.com/TanishAdke/WinStartup-Cleaner)** | Lightweight Windows boot utility for clearing volatile caches | `Python` `Windows` |
+| **[Voice-Assistant](https://github.com/TanishAdke/Voice-Assistant)** | Python voice assistant with speech recognition, TTS, news & OpenAI integration | `Python` `OpenAI` |
+
+</details>
 
 ---
 
@@ -47,9 +59,9 @@ Computer Science student building practical software across the stack — from l
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust,ts,js,py,cs,java,react,nextjs,tailwind,fastapi,vite,docker,git,vscode&perline=7&theme=dark">
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=rust,ts,js,py,cs,java,react,nextjs,tailwind,fastapi,vite,docker,git,vscode&perline=7&theme=light">
-  <img alt="Tech Stack: Rust, TypeScript, JavaScript, Python, C#, Java, React, Next.js, Tailwind CSS, FastAPI, Vite, Docker, Git, VS Code" src="https://skillicons.dev/icons?i=rust,ts,js,py,cs,java,react,nextjs,tailwind,fastapi,vite,docker,git,vscode&perline=7&theme=dark">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,vite,html,css,py,fastapi,sklearn,docker,git,vscode&perline=7&theme=dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,vite,html,css,py,fastapi,sklearn,docker,git,vscode&perline=7&theme=light">
+  <img alt="Tech Stack: TypeScript, JavaScript, React, Next.js, Tailwind CSS, Vite, HTML, CSS, Python, FastAPI, scikit-learn, Docker, Git, VS Code" src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,vite,html,css,py,fastapi,sklearn,docker,git,vscode&perline=7&theme=dark">
 </picture>
 
 </div>
