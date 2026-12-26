@@ -29,26 +29,26 @@ Computer Science student focused on **Frontend Engineering** and **AI Engineerin
 
 ### Featured Projects
 
-| Project | Focus | Description | Stack |
-| :--- | :---: | :--- | :--- |
-| **[hybrid-rag-studio](https://github.com/TanishAdke/hybrid-rag-studio)** | AI · RAG | Zero-Docker Hybrid RAG engine: from-scratch BM25, LSA dense search, RRF, reranking, citation audit & eval harness | `Python` `FastAPI` `NumPy` |
-| **[Enterprise-AI-Knowledge-Assistant](https://github.com/TanishAdke/Enterprise-AI-Knowledge-Assistant)** | AI · Full-Stack | RAG enterprise knowledge assistant with semantic search & cited LLM answers *(collaborated fork of [Rakno-27](https://github.com/Rakno-27/Enterprise-AI-Knowledge-Assistant))* | `React` `FastAPI` `Qdrant` `PostgreSQL` |
-| **[Yin-and-Yang](https://github.com/TanishAdke/Yin-and-Yang)** | Frontend | Competition-winning interactive portfolio built around the Yin & Yang philosophy ([live demo](https://zenith-ta.vercel.app/)) | `Next.js` `TypeScript` `Framer Motion` |
-| **[AI-Voice-Stress-Detection-System](https://github.com/TanishAdke/AI-Voice-Stress-Detection-System)** | AI · Full-Stack | Analyzes vocal frequency patterns to score conversational stress | `FastAPI` `librosa` `Next.js` |
-| **[Cloud-Simulation](https://github.com/TanishAdke/Cloud-Simulation)** | AI Agents | OpenEnv-compliant CloudOps simulation environment for evaluating AI agents on DevOps tasks | `Python` `Docker` `OpenEnv` |
-| **[b2b-client-portal](https://github.com/TanishAdke/b2b-client-portal)** | Frontend | Interactive B2B buyer portal frontend prototype | `React 19` `TypeScript` `Vite` |
+| # | Project | Focus | Description | Stack |
+| :---: | :--- | :---: | :--- | :--- |
+| 1 | **[Enterprise-AI-Knowledge-Assistant](https://github.com/TanishAdke/Enterprise-AI-Knowledge-Assistant)** | AI · RAG | RAG enterprise knowledge assistant with semantic search & cited LLM answers *(collaborated fork of [Rakno-27](https://github.com/Rakno-27/Enterprise-AI-Knowledge-Assistant))* | `React` `FastAPI` `Qdrant` `PostgreSQL` |
+| 2 | **[victus-thermal-rs](https://github.com/TanishAdke/victus-thermal-rs)** | Systems · Rust | Thermal controller for HP Victus (AMD SmartShift) laptops — direct ADLX/RyzenAdj FFI & native `powrprof` fallback | `Rust` `egui` `Win32` |
+| 3 | **[hybrid-rag-studio](https://github.com/TanishAdke/hybrid-rag-studio)** | AI · RAG | Zero-Docker Hybrid RAG engine: from-scratch BM25, LSA dense search, RRF, reranking, citation audit & eval harness | `Python` `FastAPI` `NumPy` |
+| 4 | **[Cloud-Simulation](https://github.com/TanishAdke/Cloud-Simulation)** | AI Agents | OpenEnv-compliant CloudOps simulation environment for evaluating AI agents on DevOps tasks | `Python` `Docker` `OpenEnv` |
+| 5 | **[LUT-Generator](https://github.com/TanishAdke/LUT-Generator)** | ML · Tooling | Extracts cinematic color palettes from reference images and exports `.cube` LUTs for video editors | `Python` `scikit-learn` `OpenCV` |
+| 6 | **[Gesture-Combat-Controller](https://github.com/TanishAdke/Gesture-Combat-Controller)** | AI · Web | Browser-based real-time MediaPipe hand-gesture controller streamed via WebSockets | `JavaScript` `MediaPipe` `Python` |
 
 <details>
-<summary><b>More projects & side tooling</b></summary>
+<summary><b>More projects</b></summary>
 
 <br/>
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
+| **[Yin-and-Yang](https://github.com/TanishAdke/Yin-and-Yang)** | Competition-winning interactive portfolio built around the Yin & Yang philosophy ([live demo](https://zenith-ta.vercel.app/)) | `Next.js` `TypeScript` `Framer Motion` |
+| **[AI-Voice-Stress-Detection-System](https://github.com/TanishAdke/AI-Voice-Stress-Detection-System)** | Full-stack app analyzing vocal frequency patterns to score conversational stress | `FastAPI` `librosa` `Next.js` |
+| **[b2b-client-portal](https://github.com/TanishAdke/b2b-client-portal)** | Interactive B2B buyer portal frontend prototype | `React 19` `TypeScript` `Vite` |
 | **[Satyam-Advertising](https://github.com/TanishAdke/Satyam-Advertising)** | Responsive business website for Satyam Advertising showcasing services & featured work | `Next.js` `TypeScript` `Tailwind CSS` |
-| **[Gesture-Combat-Controller](https://github.com/TanishAdke/Gesture-Combat-Controller)** | Browser-based real-time MediaPipe hand-gesture controller streamed via WebSockets | `JavaScript` `MediaPipe` `Python` |
-| **[LUT-Generator](https://github.com/TanishAdke/LUT-Generator)** | Extracts cinematic color palettes from reference images and exports `.cube` LUTs | `Python` `scikit-learn` `OpenCV` |
-| **[victus-thermal-rs](https://github.com/TanishAdke/victus-thermal-rs)** | Windows thermal controller for HP Victus (AMD SmartShift) laptops | `Rust` `egui` `Win32` |
 | **[WinStartup-Cleaner](https://github.com/TanishAdke/WinStartup-Cleaner)** | Lightweight Windows boot utility for clearing volatile caches | `Python` `Windows` |
 | **[Voice-Assistant](https://github.com/TanishAdke/Voice-Assistant)** | Python voice assistant with speech recognition, TTS, news & OpenAI integration | `Python` `OpenAI` |
 
