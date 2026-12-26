@@ -22,7 +22,7 @@
 Computer Science student focused on **Frontend Engineering** and **AI Engineering** — crafting responsive, animated interfaces and wiring them to RAG, ML, and agent-powered backends.
 
 - **Frontend Engineering:** React 19, Next.js, TypeScript, Tailwind CSS, Framer Motion, Vite
-- **AI Engineering:** RAG pipelines, semantic search (`Qdrant`), LLMs (`OpenAI`), FastAPI, `scikit-learn`, `librosa`, OpenEnv evaluation
+- **AI Engineering:** Hybrid RAG (BM25, dense search, RRF, reranking), eval harnesses, LLMs (`OpenAI`, `Gemini`), `Qdrant`, FastAPI, `scikit-learn`, `librosa`, OpenEnv
 - **On the side:** Low-level Windows utilities & desktop tooling (Rust, C#, Python)
 
 ---
@@ -31,11 +31,11 @@ Computer Science student focused on **Frontend Engineering** and **AI Engineerin
 
 | Project | Focus | Description | Stack |
 | :--- | :---: | :--- | :--- |
+| **[hybrid-rag-studio](https://github.com/TanishAdke/hybrid-rag-studio)** | AI · RAG | Zero-Docker Hybrid RAG engine: from-scratch BM25, LSA dense search, RRF, reranking, citation audit & eval harness | `Python` `FastAPI` `NumPy` |
 | **[Enterprise-AI-Knowledge-Assistant](https://github.com/TanishAdke/Enterprise-AI-Knowledge-Assistant)** | AI · Full-Stack | RAG enterprise knowledge assistant with semantic search & cited LLM answers *(collaborated fork of [Rakno-27](https://github.com/Rakno-27/Enterprise-AI-Knowledge-Assistant))* | `React` `FastAPI` `Qdrant` `PostgreSQL` |
 | **[Yin-and-Yang](https://github.com/TanishAdke/Yin-and-Yang)** | Frontend | Competition-winning interactive portfolio built around the Yin & Yang philosophy ([live demo](https://zenith-ta.vercel.app/)) | `Next.js` `TypeScript` `Framer Motion` |
 | **[AI-Voice-Stress-Detection-System](https://github.com/TanishAdke/AI-Voice-Stress-Detection-System)** | AI · Full-Stack | Analyzes vocal frequency patterns to score conversational stress | `FastAPI` `librosa` `Next.js` |
 | **[Cloud-Simulation](https://github.com/TanishAdke/Cloud-Simulation)** | AI Agents | OpenEnv-compliant CloudOps simulation environment for evaluating AI agents on DevOps tasks | `Python` `Docker` `OpenEnv` |
-| **[Satyam-Advertising](https://github.com/TanishAdke/Satyam-Advertising)** | Frontend | Responsive business website for Satyam Advertising showcasing services & featured work | `Next.js` `TypeScript` `Tailwind CSS` |
 | **[b2b-client-portal](https://github.com/TanishAdke/b2b-client-portal)** | Frontend | Interactive B2B buyer portal frontend prototype | `React 19` `TypeScript` `Vite` |
 
 <details>
@@ -45,6 +45,7 @@ Computer Science student focused on **Frontend Engineering** and **AI Engineerin
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
+| **[Satyam-Advertising](https://github.com/TanishAdke/Satyam-Advertising)** | Responsive business website for Satyam Advertising showcasing services & featured work | `Next.js` `TypeScript` `Tailwind CSS` |
 | **[Gesture-Combat-Controller](https://github.com/TanishAdke/Gesture-Combat-Controller)** | Browser-based real-time MediaPipe hand-gesture controller streamed via WebSockets | `JavaScript` `MediaPipe` `Python` |
 | **[LUT-Generator](https://github.com/TanishAdke/LUT-Generator)** | Extracts cinematic color palettes from reference images and exports `.cube` LUTs | `Python` `scikit-learn` `OpenCV` |
 | **[victus-thermal-rs](https://github.com/TanishAdke/victus-thermal-rs)** | Windows thermal controller for HP Victus (AMD SmartShift) laptops | `Rust` `egui` `Win32` |
