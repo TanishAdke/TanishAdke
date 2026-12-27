@@ -20,7 +20,7 @@
 
 ### About
 
-B.Tech AI & Data Science student (Class of 2027) focused on **AI / LLM Engineering** and **Frontend Engineering** — building RAG pipelines, evaluated FastAPI backends, and responsive TypeScript interfaces.
+B.Tech AI & Data Science student (Class of 2027) focused on **AI / LLM Engineering** and **Frontend Engineering**l.
 
 - **AI & Backend:** Hybrid RAG (BM25, dense search, RRF, reranking), eval harnesses, LLMs (`OpenAI`, `Gemini`), `Qdrant`, FastAPI, PostgreSQL, Docker, `scikit-learn`, `librosa`
 - **Frontend:** React 19, Next.js, TypeScript, Tailwind CSS, Framer Motion, Vite
